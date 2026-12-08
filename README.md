@@ -1,12 +1,6 @@
 # SolarClean IoT
 Dashboard monitoring & kontrol pembersih panel surya otomatis (ESP32). Frontend mengikuti desain dark slate dari referensi, dengan backend Node.js tanpa paket tambahan dan firmware Arduino.
 
-## Jalankan di Windows / VS Code
-1. Instal Node.js 22 atau lebih baru dan Git. Ekstrak ZIP dan buka folder `solarclean-iot` (yang berisi `package.json`) di VS Code.
-2. Buka Terminal > New Terminal dan jalankan `node -v`, lalu `npm start` (PowerShell jika npm diblokir: `npm.cmd start`). Tidak perlu `npm install`.
-3. Buka http://localhost:3000. Default adalah simulator backend, bukan data sensor asli. Klik simulasi 18% lalu STOP, reset 0%, mode manual dan CLEAN NOW.
-4. `npm test` menjalankan pengujian otomatis simulator dan REST API. `Ctrl+C` menghentikan server.
-
 ## Struktur
 - `frontend/`: HTML, CSS, JS, simulator bersama, salinan firmware untuk modal.
 - `backend/server.js`: HTTP server, REST API, proxy ke ESP32 dari konfigurasi lokal.
