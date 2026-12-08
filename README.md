@@ -1,5 +1,5 @@
 # SolarClean IoT
-Dashboard monitoring & kontrol pembersih panel surya otomatis (ESP32). Frontend mengikuti desain dark slate dari referensi, dengan backend Node.js tanpa paket tambahan dan firmware Arduino.
+Dashboard monitoring & kontrol pembersih panel surya otomatis (ESP32). Frontend mengikuti desain dark slate dari referensi, dengan backend Node.js 
 
 ## Struktur
 - `frontend/`: HTML, CSS, JS, simulator bersama, salinan firmware untuk modal.
