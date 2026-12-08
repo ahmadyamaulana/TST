@@ -13,7 +13,7 @@ Dashboard monitoring & kontrol pembersih panel surya otomatis (ESP32). Frontend 
 - `firmware/SolarClean/`: sketch dan contoh kredensial WiFi.
 - `tests/`: tes Node.js; `.github/workflows/`: CI dan deploy demo Pages manual.
 
-## ESP32 asli (jaringan lokal)
+## ESP32 
 - Arduino IDE: board ESP32 Dev Module (ESP32 klasik dual-core), library ESP32Servo dan ArduinoJson versi 7; paket board ESP32 Arduino 3.x. Firmware belum dikompilasi/diuji pada perangkat fisik di lingkungan pembuatannya.
 - Salin `firmware/SolarClean/secrets.example.h` menjadi `secrets.h`, lalu isi SSID dan password sendiri. Buka `SolarClean.ino`, pilih board & port, upload. Gunakan Serial Monitor 115200 untuk melihat IP. Kalibrasi awal sekitar 10 detik di udara bersih; mode awal perangkat manual agar aman. Aktifkan mode otomatis secara sengaja setelah pengujian.
 - Salin `.env.example` menjadi `.env` di root. Isi `ESP32_URL=http://192.168.1.20` (ganti IP dengan hasil Serial Monitor, tanpa `/api/status`). PC dan ESP32 harus berada di jaringan lokal yang sama. Restart `npm start`. Dashboard akan menunjukkan ESP32 ONLINE jika telemetri berhasil; gagal koneksi tidak beralih diam-diam ke simulasi.
@@ -26,7 +26,7 @@ Dashboard monitoring & kontrol pembersih panel surya otomatis (ESP32). Frontend 
 | GET | /api/health | status server dan sumber data |
 | GET | /api/status | telemetri + source |
 | POST | /api/command | `{"action":"CLEAN_NOW"}`, `{"action":"STOP"}`, `{"action":"CALIBRATE"}`, `{"autoMode":true}` atau false |
-| POST | /api/simulation | `{"highPercent":18}` (simulasi saja) |
+| POST | /api/simulation | `{"highPercent":18}`  |
 
 ## Upload ke GitHub
 Buat repo kosong `solarclean-iot` di https://github.com/new (jangan centang README, .gitignore atau license otomatis jika mengikuti langkah Git berikut). Di terminal root folder:
