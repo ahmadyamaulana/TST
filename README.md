@@ -27,18 +27,3 @@ Dashboard monitoring & kontrol pembersih panel surya otomatis (ESP32). Frontend 
 | GET | /api/status | telemetri + source |
 | POST | /api/command | `{"action":"CLEAN_NOW"}`, `{"action":"STOP"}`, `{"action":"CALIBRATE"}`, `{"autoMode":true}` atau false |
 | POST | /api/simulation | `{"highPercent":18}`  |
-
-## Upload ke GitHub
-Buat repo kosong `solarclean-iot` di https://github.com/new (jangan centang README, .gitignore atau license otomatis jika mengikuti langkah Git berikut). Di terminal root folder:
-```bash
-git init
-git add .
-git commit -m "Initial SolarClean IoT project"
-git branch -M main
-git remote add origin https://github.com/USERNAME/solarclean-iot.git
-git push -u origin main
-```
-Ganti USERNAME, login Git jika diminta. Jika nama/email Git belum diset, gunakan `git config --global user.name "Nama Anda"` dan `git config --global user.email "email Anda"`. Jangan commit `.env` atau `secrets.h`. Tidak perlu upload ZIP; upload isi folder proyek.
-
-## Publikasi demo GitHub Pages (opsional)
-Settings > Pages > Source: GitHub Actions. Actions > Deploy demo to GitHub Pages > Run workflow. Demo statis berjalan dengan simulator browser, bukan ESP32 asli. GitHub Pages tidak menjalankan backend Node.js dan HTTPS publik tidak cocok mengakses HTTP lokal ESP32 secara langsung. Untuk kontrol asli gunakan backend lokal. Backend bind localhost secara default; jangan expose ke internet atau jaringan tidak tepercaya: belum ada autentikasi pengguna, TLS, atau proteksi akses fisik. Deployment publik yang mengontrol alat membutuhkan autentikasi, HTTPS, akses jaringan aman, dan otorisasi perangkat. Tailwind, Chart.js dan font memakai CDN, jadi internet dibutuhkan untuk tampilan lengkap dan grafik.
