@@ -1,0 +1,3 @@
+#pragma once
+#define WIFI_SSID "NAMA_WIFI"
+#define WIFI_PASSWORD "PASSWORD_WIFI"

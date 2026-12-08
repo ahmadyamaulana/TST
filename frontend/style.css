@@ -1,0 +1,59 @@
+
+    /* Tema Industrial IoT Dark Slate dengan kontras tinggi */
+    body {
+      background-color: #020617;
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(16, 185, 129, 0.07) 0%, transparent 38%),
+        radial-gradient(circle at 88% 15%, rgba(14, 165, 233, 0.07) 0%, transparent 38%);
+      color: #f8fafc;
+    }
+
+    /* Styling custom range slider */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 8px;
+      border-radius: 999px;
+      background: #1e293b;
+      border: 1px solid #334155;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #38bdf8;
+      border: 2px solid #0f172a;
+      margin-top: -7px;
+      box-shadow: 0 0 10px rgba(56, 189, 248, 0.55);
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+      background: #7dd3fc;
+    }
+
+    /* Custom Scrollbar untuk Serial Terminal & Modal */
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: #090d16;
+      border-radius: 8px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 8px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: #475569;
+    }
+  
+button:disabled { opacity:.45; cursor:not-allowed; }
+#servo-wiper-bar { transition:left .25s linear; }
